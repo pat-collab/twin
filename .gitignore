@@ -1,0 +1,108 @@
+twin/backend/.env
+twin/backend/servertroubleshootcode.py
+
+# Remove personal data
+git reset HEAD twin/backend/data/
+git reset HEAD twin/memory/
+git reset HEAD twin/backend/servertroubleshootcode.py
+
+# Update .gitignore
+cd twin
+notepad .gitignore
+```
+
+Add these lines to `.gitignore`:
+```
+# Personal data
+backend/data/
+memory/
+
+# Troubleshooting files
+backend/servertroubleshootcode.py
+C:\Users\edmon\projects\AI\twin\backend\lambda-package
+twin/backend/lambda-deployment.zip
+
+
+# Lambda build artifacts
+backend/lambda-package/
+backend/*.zip
+backend/me.txt
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate.d/
+*.tfvars
+!terraform.tfvars
+!prod.tfvars
+
+# Lambda packages
+lambda-deployment.zip
+lambda-package/
+
+# Environment files
+.env
+.env.*
+
+# Node
+node_modules/
+out/
+.next/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+uv.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate.d/
+*.tfvars.secret
+
+# Lambda packages
+lambda-deployment.zip
+lambda-package/
+
+# Memory storage (contains conversation history)
+memory/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+out/
+.next/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# AWS
+.aws/
+w2day4.md
+w2day5.md
